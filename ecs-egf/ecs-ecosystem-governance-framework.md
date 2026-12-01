@@ -996,6 +996,19 @@ of the Operational Annex (Annex B), and the issuer MUST record the
 holder's explicit consent to its inclusion; withdrawal of that consent is
 a mandatory revocation trigger.
 
+[ECS-BDG-13] Where a Badge carries a communication channel attribute (for
+example an email address or a telephone number), the issuer MUST have
+verified, before issuance, that the holder controls that channel: by a
+challenge sent over the channel that the holder answers (for example a
+one-time code or a link), or because the issuer itself assigned the
+address or the number to the holder. An issuer MUST NOT set in a Badge a
+communication channel attribute it has not verified. A Badge issuer MUST
+keep the Badges it issued up to date: when an attribute of a Badge, a
+communication channel attribute included, is out of date (it no longer
+describes the holder, or the holder no longer controls the channel), the
+issuer MUST revoke that Badge per [ECS-BDG-7] and issue the holder a new
+one that carries the current values.
+
 [ECS-BDG-6] Badge credentials MUST be issued as AnonCreds Verifiable
 Trust Credentials ([VT-ECS-BADGE-CRED-ANON]) with revocation support, and
 MUST NOT be published in any DID Document.
